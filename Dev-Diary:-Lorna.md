@@ -1,1 +1,35 @@
-yada
+## Day 1 - 23rd Oct 2020
+
+I have never used React before and only used NodeJS last night for the first time and that was in an unsuccessful attempt to hook up the Twilio app to my Takeaway Challenge App. 
+
+My goals for today were to hit the 2 learning outcomes:
+1. Write and run some node code.
+2. Write and run a simple test in nodeJS and Jest.
+
+After planning our initial strategy and downloading Node, npm and MongoDB, we broke off individually to learn the above. Our intention is to be able to code FizzBuzz and the Airport Challenge using NodeJS tomorrow.
+
+To learn these skills, I decided to try watching an hour long YouTube tutorial in each subject- NodeJS and testing using Jest. I selected the videos because of their view counts and the reputation of the presenter.
+
+### Video 1 - https://www.youtube.com/watch?v=TlB_eWDSMt4&t=1195s 'NodeJS Tutorial for Beginners: Learn Node in 1 Hour'
+This video laid out the advantages of using NodeJS- for agile development, scalability, speed, use of JavaScript, consistent codebase and access to libraries. It also explained that NodeJS isn't suitable for CPU-intensive apps. 
+
+The course explained that instead of a browser window, NodeJS has 'global' scope and certain functions such as setTimeout() and clearInterval() are global. However, a variable or function is scoped only to the file it is declared in.  
+
+Linked to this is the concepts of splitting code up into modules, which are like small building blocks. Each file in your app is a module. As each file has private scope, you need to explicitly export functions and variables to make them public and accessible elsewhere in your code.
+
+To create a module, you save a file with a '.js' ending. Inside, you need to export it by placing, at the bottom of the file page, 'module.exports = _name of function_' Not everything requires exporting.  To load a module, you require a module by adding at the top of the page, 'require('./modulename')'. Each module is wrapped by an invisible function so it can be executed.
+
+There is also a library of modules you can import that help with certain tasks, like Ruby gems. The Path module helps with viewing file paths. The os module helps you access information about the operating system of your computer. The files module lets you manipulate files. Events lets you set listeners and emitters for certain events.  Lastly, the http module helps you create networking apps. However, the video immediately goes on to say to use Express instead. 
+
+
+### Video 2- https://www.youtube.com/watch?v=7r4xVDI2vho 'Jest Crash Course - Unit Testing in JavaScript'
+After setting up Jest locally, this tutorial took me through a series of small tests using Jest and I felt more confident in trying to use it by the end. It is very similar to Rspec and Jasmine. 
+
+Jest has a list of 'matchers' which are ways of testing your code hits certain requirements. These can be as simple as '.toBe()' where you are seeking to match a string or '.toEqual()' where you want to match an array or object. Or you can check if assertions are called when trying to run asynchronous data such as with an Axios request. 
+
+You can also have code run before either each test or before all the tests and likewise after each, or after the whole batch, using the 'beforeEach/beforeAll' and 'AfterEach/AfterAll' functions. 
+
+Lastly, it's possible to use 'npm testwatch' to run your tests alongside coding so the moment your code begins to fail a test, you're alerted through the terminal.
+
+## Outcome
+I now feel a bit more prepared to tackle the coding challenges tomorrow. In particular, Jest seems reasonably straightforward if I can get it running. What I do want to research next is Express for the backend of our project as I feel both the airport and FizzBuzz challenges are only frontend and node is really all about the backend. 
