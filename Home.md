@@ -8,14 +8,3 @@ Branches: Branch per feature. Production Branch. Master Branch.
 
 Trello board: https://trello.com/b/LpteRJPv/slow-to-react-js
 
-## Dev Diary
-
-Ben:
-
-Melissa:
-
-Krzysztof:
-
-Heather:
-
-Lorna:
