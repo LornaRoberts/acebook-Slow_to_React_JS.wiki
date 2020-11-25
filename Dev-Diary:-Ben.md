@@ -1,16 +1,17 @@
 Things to learn:
 
 Write and run some code in Node.js
+* Looked at setting up the seed app as a group.
+
 
 I can write a simple test using Node.js and Jest
+* Completed the the FizzBuzz app in Node using TDD
+* used the objects in the Airport challenge to test mocking in Jest.
+** We came up against challenges in our understanding of what we were trying to mock.  We were trying to apply to much of what we had learned from Ruby whereas JS seems happy for us to create mock objects rather than trying to mock a class (particularly around properties).  We can mock methods or functions and demonstrated this by mocking the random number used in the weather using spyOn.  The take away was definitely to work our what you need to mock carefully and see if there are simpler ways of replacing the thing you are trying to mock
 
 Additional:
-MVC applied to REACT.js/Node.js
+For this project I feel that I need a full understanding of the M.E.R.N architecture and have found this to be very useful:
 
-Questions:
+https://levelup.gitconnected.com/a-complete-guide-build-a-scalable-3-tier-architecture-with-mern-stack-es6-ca129d7df805
 
-Requirements to run node?
-Syntax of Jest?
 
-Bigger questions:
-How do we build and host a node.js api?
