@@ -1,4 +1,4 @@
-## Day 1 - 23rd Oct 2020
+# Day 1 - 23rd Oct 2020
 
 I have never used React before and only used NodeJS last night for the first time and that was in an unsuccessful attempt to hook up the Twilio app to my Takeaway Challenge App. 
 
@@ -33,3 +33,19 @@ Lastly, it's possible to use 'npm testwatch' to run your tests alongside coding 
 
 ## Outcome
 I now feel a bit more prepared to tackle the coding challenges tomorrow. In particular, Jest seems reasonably straightforward if I can get it running. What I do want to research next is Express for the backend of our project as I feel both the airport and FizzBuzz challenges are only frontend and node is really all about the backend. 
+
+# Day 2 24/11/20
+
+Today, my main focus was on learning from the video https://www.youtube.com/watch?v=vjf774RKrLc 'Build A Restful Api With Node.js Express & MongoDB | Rest Api Tutorial' by Dev Ed. 
+
+This video took you step by step through building a very basic CRUD app's backend. It introduced the concept of Middleware such as your routes, connecting to your database in mongoDB using Mongoose, getting a list of posts, updating posts, adding posts and deleting posts.  It also introduced the use of Postman as a way of testing your connection to your API via your get/post/patch/delete routes. 
+
+In the directories for the folders there were the following files:
+
+./models - this contains Post.js which holds the schema or rules for sending information using the post format. 
+./routes- this contains posts.js which holds all the routes to and from the database
+app.js- the controller with middleware, the connection to the database and the server start up. 
+
+## Outcome
+I feel more ready to get going with the team challenge now, as I feel I have a framework I can hang the tasks on. I feel I could know more about mongoDB so that will be my next self-learning task.
+ 
