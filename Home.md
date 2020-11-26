@@ -8,3 +8,5 @@ Branches: Branch per feature. Production Branch. Master Branch.
 
 Trello board: https://trello.com/b/LpteRJPv/slow-to-react-js
 
+Miro board: https://miro.com/app/board/o9J_lds0LUk=/
+
