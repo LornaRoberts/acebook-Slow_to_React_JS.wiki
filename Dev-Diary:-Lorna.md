@@ -55,7 +55,7 @@ Today has been split into 3 key parts.
 ### MERN stack architecture
 Leo, the coaching assistant, went through the basics of MERN 3 tier architecture with us. 
 
-![]https://aspblogs.blob.core.windows.net/media/fredriknormen/WindowsLiveWriter/UsingWebServicesina3tierarchitecture_134F6/3tier_2.jpg
+![3 tier architecture diagram](https://aspblogs.blob.core.windows.net/media/fredriknormen/WindowsLiveWriter/UsingWebServicesina3tierarchitecture_134F6/3tier_2.jpg)
 
 ### mongoDB
 I watched a couple of videos on Youtube about mongoDB, what it is and why you use it. https://www.youtube.com/watch?v=9JSG7Na2S4M and https://www.youtube.com/watch?v=9JZJsChpwKs 
