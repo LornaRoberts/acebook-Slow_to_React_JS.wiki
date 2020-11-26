@@ -49,3 +49,51 @@ app.js- the controller with middleware, the connection to the database and the s
 ## Outcome
 I feel more ready to get going with the team challenge now, as I feel I have a framework I can hang the tasks on. I feel I could know more about mongoDB so that will be my next self-learning task.
  
+# Day 3 25th Nov 2020
+Today has been split into 3 key parts.
+
+### MERN stack architecture
+Leo, the coaching assistant, went through the basics of MERN 3 tier architecture with us. 
+
+![]https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.tonymarston.net%2Fphp-mysql%2Finfrastructure-03.png&imgrefurl=https%3A%2F%2Fwww.tonymarston.net%2Fphp-mysql%2F3-tier-architecture.html&tbnid=OEibStr09oWOcM&vet=12ahUKEwjmoMmO4J_tAhVNpBoKHUEuBkEQMygNegQIARBZ..i&docid=Y2K9N_SFtFefhM&w=528&h=268&q=merrn%203%20tier%20architecture&ved=2ahUKEwjmoMmO4J_tAhVNpBoKHUEuBkEQMygNegQIARBZ
+
+### mongoDB
+I watched a couple of videos on Youtube about mongoDB, what it is and why you use it. https://www.youtube.com/watch?v=9JSG7Na2S4M and https://www.youtube.com/watch?v=9JZJsChpwKs 
+
+I discovered that mongoDB is an example of nosql which stands for Not Only SQL. It stores data in flexible JSON like objects rather than table s with rows and columns. It is apparently great for scalability. If you want to test it, you would use Mocha. 
+
+It's actually a collection of documents and while a 'collection' is similar to a table, it's not quite the same. 
+If I had a traditional relational database, I would have 2 tables one for authors and one for books.
+However, using mongoDB, I would just have one collection and nest one set of data inside the other:
+
+author {
+         id:
+         name:
+         books:{
+                book 1 {
+                         title:
+                         publisher:
+                         year:
+                        },
+                book 2 {
+                         title:
+                         publisher:
+                         year:
+                        },
+          location:
+          awards:
+          } 
+
+This layout above is called a schema and it's possible to have 2 schemas in a models file.
+
+### Deleting a post
+The team got together to attempt our first feature- deleting a post- and did it through mobbing. Krzysztof was the driver and we all chipped in ideas. One of the key issues was how to define our user id parameter using the code examples already given to us vs the code we were finding online. In the end, Melissa found the usable code and it was successfully implemented. 
+
+## Outcome
+We had a 'Communities of Interest' meeting in the late afternoon and discovered that out of another 2 groups working on React/JS, we were neither the slowest nor the most advanced. I feel that we would agree that our process of taking time to learn a bit about Express and node before working on the code base was sensible and that we can slowly start implementing features now.
+
+         
+
+
+        
+       
