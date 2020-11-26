@@ -55,7 +55,7 @@ Today has been split into 3 key parts.
 ### MERN stack architecture
 Leo, the coaching assistant, went through the basics of MERN 3 tier architecture with us. 
 
-![]https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.tonymarston.net%2Fphp-mysql%2Finfrastructure-03.png&imgrefurl=https%3A%2F%2Fwww.tonymarston.net%2Fphp-mysql%2F3-tier-architecture.html&tbnid=OEibStr09oWOcM&vet=12ahUKEwjmoMmO4J_tAhVNpBoKHUEuBkEQMygNegQIARBZ..i&docid=Y2K9N_SFtFefhM&w=528&h=268&q=merrn%203%20tier%20architecture&ved=2ahUKEwjmoMmO4J_tAhVNpBoKHUEuBkEQMygNegQIARBZ
+![]https%3A%2F%2Fwww.tonymarston.net%2Fphp-mysql%2Finfrastructure-03.png&imgrefurl=https%3A%2F%2Fwww.tonymarston.net%2Fphp-mysql%2F3-tier-architecture.html&tbnid=OEibStr09oWOcM&vet=12ahUKEwjmoMmO4J_tAhVNpBoKHUEuBkEQMygNegQIARBZ..i&docid=Y2K9N_SFtFefhM&w=528&h=268&q=merrn%203%20tier%20architecture&ved=2ahUKEwjmoMmO4J_tAhVNpBoKHUEuBkEQMygNegQIARBZ
 
 ### mongoDB
 I watched a couple of videos on Youtube about mongoDB, what it is and why you use it. https://www.youtube.com/watch?v=9JSG7Na2S4M and https://www.youtube.com/watch?v=9JZJsChpwKs 
