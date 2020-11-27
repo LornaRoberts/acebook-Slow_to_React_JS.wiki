@@ -95,6 +95,8 @@ We had a 'Communities of Interest' meeting in the late afternoon and discovered 
 # Day 4 27th November 2020
 Pairing with Krzysztof today on the back end. After stand up, we had a couple of open tickets that we wanted to complete. We wanted the posts to show in descending date order, we wanted to add a date to the post and also wanted allow the post to show new lines where they've originally been entered in the text field.
 
+We had a couple of questions about the database and asked Leo for some background info. In the process, we discovered that each of our separate local machines is saving to a local database so we need to create an external mongoDB database for us all to connect to together. We need to hide our login credentials in the .env file which we can access through the dotenv module in node.
+
 We managed to sort the date using .sort() at the end of the incoming data string. 
 The date was a simple case of adding Posts.date to the handlebars file.
 
