@@ -10,3 +10,4 @@ Trello board: https://trello.com/b/LpteRJPv/slow-to-react-js
 
 Miro board: https://miro.com/app/board/o9J_lds0LUk=/
 
+React FakeBook front-end that consumes this API: https://github.com/mkneale/react_fakebook/tree/master
