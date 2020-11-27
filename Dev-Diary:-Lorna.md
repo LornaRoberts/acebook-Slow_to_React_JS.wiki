@@ -92,8 +92,19 @@ The team got together to attempt our first feature- deleting a post- and did it 
 ## Outcome
 We had a 'Communities of Interest' meeting in the late afternoon and discovered that out of another 2 groups working on React/JS, we were neither the slowest nor the most advanced. I feel that we would agree that our process of taking time to learn a bit about Express and node before working on the code base was sensible and that we can slowly start implementing features now.
 
-         
+# Day 4 27th November 2020
+Pairing with Krzysztof today on the back end. After stand up, we had a couple of open tickets that we wanted to complete. We wanted the posts to show in descending date order, we wanted to add a date to the post and also wanted allow the post to show new lines where they've originally been entered in the text field.
 
+We managed to sort the date using .sort() at the end of the incoming data string. 
+The date was a simple case of adding Posts.date to the handlebars file.
+
+The most challenging was trying to find out how to get the line breaks to be read back in the html. Krzysztof solved this by using:
+```
+style="white-space: break-spaces"
+```      
+
+### Outcome
+My next step is to gain more knowledge of the front end that Ben and Melissa have begun in React. I will achieve this through mixing up the pairing partners and taking my turn on the front end.
 
         
        
