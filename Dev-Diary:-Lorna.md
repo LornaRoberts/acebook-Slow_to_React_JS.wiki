@@ -92,7 +92,7 @@ The team got together to attempt our first feature- deleting a post- and did it 
 ## Outcome
 We had a 'Communities of Interest' meeting in the late afternoon and discovered that out of another 2 groups working on React/JS, we were neither the slowest nor the most advanced. I feel that we would agree that our process of taking time to learn a bit about Express and node before working on the code base was sensible and that we can slowly start implementing features now.
 
-# Day 4 27th November 2020
+# Day 4 26th November 2020
 Pairing with Krzysztof today on the back end. After stand up, we had a couple of open tickets that we wanted to complete. We wanted the posts to show in descending date order, we wanted to add a date to the post and also wanted allow the post to show new lines where they've originally been entered in the text field.
 
 We had a couple of questions about the database and asked Leo for some background info. In the process, we discovered that each of our separate local machines is saving to a local database so we need to create an external mongoDB database for us all to connect to together. We need to hide our login credentials in the .env file which we can access through the dotenv module in node.
@@ -107,6 +107,78 @@ style="white-space: break-spaces"
 
 ### Outcome
 My next step is to gain more knowledge of the front end that Ben and Melissa have begun in React. I will achieve this through mixing up the pairing partners and taking my turn on the front end.
+
+# Day 5 27th November 2020
+Paired with Ben today which was great as I have never paired with him before. He explained that React takes resources from the backend rather than the backend giving resources to the frontend. I had never used React before so the codebase was entirely new. Ben walked me through the code so far. We had several tasks on our agenda for the day:
+* To Link the Frontend to the backend 
+* To allow users to sign up
+* To allow users to sign in
+
+It was straightforward enough to replicate the sign up form that Melissa and Ben had made yesterday for the purposes of signing in. However, where we struggled was with finding out how to render the json from the database on to the page.  Ben tried multiple permutations of fetch and async/await. We got the json to appear in the console. However, next we needed to render it on the page and this caused great frustration. Ben was working on the props (properties) but there was a gap in our knowledge. We felt we were close but ran out of time in the end. 
+
+### Outcome
+React was a little less of a mystery to me at the end of the day but I realised I needed to take a course over the weekend to get up to speed to be of any actual help to the team.
+
+# Weekend study 29th November 2020
+I logged in to see that both Ben and Krzysztof had cracked the problem! Ben had found a resource [React Docs](https://reactjs.org/docs/faq-ajax.html) which detailed exactly what we were trying to achieve. 
+
+```
+componentDidMount() {
+    fetch("https://api.example.com/items")
+      .then(res => res.json())
+      .then(
+        (result) => {
+          this.setState({
+            isLoaded: true,
+            items: result.items
+          });
+        },
+        // Note: it's important to handle errors here
+        // instead of a catch() block so that we don't swallow
+        // exceptions from actual bugs in components.
+        (error) => {
+          this.setState({
+            isLoaded: true,
+            error
+          });
+        }
+      )
+  }
+
+  render() {
+    const { error, isLoaded, items } = this.state;
+    if (error) {
+      return <div>Error: {error.message}</div>;
+    } else if (!isLoaded) {
+      return <div>Loading...</div>;
+    } else {
+      return (
+        <ul>
+          {items.map(item => (
+            <li key={item.id}>
+              {item.name} {item.price}
+            </li>
+          ))}
+        </ul>
+      );
+    }
+  }
+}
+```
+I would stumble upon the same solution at the end of the Brad Traversy Youtube course I was studying today https://www.youtube.com/watch?v=sBws8MSXN7A&t=705s
+
+The key is the creation of a componentDidMount() function within the class component that handles the Ajax request (or Axios- in the case of my course). It's all because your component's state changes with the upload of the data and this allows for this. Then you render by mapping the items within this.state. 
+
+Other takeaways from the crash course I took were:
+1. That react objects can have a state that determines how it will render and behave. 
+2. The Create React App CLI tool creates the bare bones of a little app that you can build upon.
+3. Inline styling lets us keep our css inside our component files.
+4. You can also use variables for styling then you put it within a function.
+5. uuid component allows you to generate random id numbers.
+6. To separate routers in app.js, put <Route exact path='/' .. which stops both routes showing at the same time.
+
+### Outcome
+The course helped some in improving my understanding of React. However, I remain confused about State and Props. I own a longer React course on Udemy and I will need to consult this as soon as time permits. In the meantime, I may look for a shorter explanation of these online.
 
         
        
