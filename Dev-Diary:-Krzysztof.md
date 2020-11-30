@@ -23,3 +23,13 @@ In terms of learning, I have learned about the following:
 I will make sure that over the weekend I will:
 - have a look at some resources on how to test controller components of the back end API,
 - explore some REACT introduction materials to make sure that starting on Monday, I will be able t jump into some front end. Especially that these past two days I was working on the back end.
+
+# Short log from 28/11/2020 to 30/11/20.
+
+Over the weekend, as has been mentioned in the previous log, I made sure to look at some basics of REACT. In turn I have created two simple side projects. One of them was my first REACT app, which can be found [here](https://github.com/krzy5zt0f-1/first_react). It is concerned  around introducing basic concepts and making sure to use some native functionality, i.e. `useState`, to make the page dynamic. 
+I also did another app that made me practice how to do API requests with REACT, it can be found [here](https://github.com/krzy5zt0f-1/weather_api). This is similar to the last step of thermostat pair-programming challenge. I made it so that you can check weather in a city of your choice on a same page without loadings. 
+
+As for my work on Monday, I paired up with Ben. We successfully hooked up our `FakeBook` front-end app to back-end and made it possible to register new users through it. We are still working and trying to develop feature of being able to log in as an existing user and having the session persist. 
+
+### In conclusion
+I will make sure to have a look at this [article](https://www.robinwieruch.de/local-storage-react) before working further through log in functionality. I will also try and use it in my simple weather app I did over the weekend, making sure to deepen my understanding of `localStorage` Hook. 
