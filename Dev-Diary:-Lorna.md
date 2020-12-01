@@ -181,4 +181,26 @@ Other takeaways from the crash course I took were:
 The course helped some in improving my understanding of React. However, I remain confused about State and Props. I own a longer React course on Udemy and I will need to consult this as soon as time permits. In the meantime, I may look for a shorter explanation of these online.
 
         
-       
+# Day 6  30th November 2020
+I decided today that I wanted to either work on handling json data or learn more about state in React, depending on whether I was frontend or back.  I was paired with Melissa and we worked on the backend together. The tickets were to be that:
+* Posts can be liked, and return a count and an array of people
+* Posts can only be liked once.
+
+We started by trying to have a simple number for likes, rather than an array. This worked. However, we switched over from me driving to Melissa and the code wasn't working as well causing hours of frustration. At the end of the afternoon, we asked Ben and Krzysztof to help us. Ben located the problem as being Melissa's database which he found instructions for changing the .env file and got it all working correctly!
+
+I spent a couple of hours in the evening working on the like array as I was frustrated to have made so little progress during the day.  I created an array of likes that took a hard-wired number, however, I couldn't quite figure out how to access the user ID from the post controller so I left it there for the night.
+
+### outcome
+To find out how to get the user ID from another controller.
+
+# Day 7 1st December 2020
+I was paired with Krzysztof today and we worked on the backend with the likes.
+
+We first took a detour to create an alert for when you sign up that confirms success and asks you to now login. 
+
+Then we looked at the likes. Krzysztof showed me his theory that by simply importing the users model, we could have access to the users ID. This worked.  We then tested our ability to like posts (unattached to users at this time). We quickly stumbled across a bug that was occasionally pushing a null into the user id array. This was being counted in the number of likes. We coded a guard clause to prevent this. However, it was still happening. On console logging the 'null', we discovered that it was actually undefined. While we did not uncover the exact cause, we were able to add another guard clause in preventing an undefined id and this was successful in preventing any more entries marked 'null'. We also coded so that you could only add a like once and as a stretch goal, since we felt it was going to be straightforward, we also coded for a delete like function which removed both the id from the array and reduced the array.length by one.
+
+We had our retro afterwards. What came up strongly was the need to focus on TDD in the coming days as it has been largely pushed to the side by the focus on learning new concepts. I know that I am guilty of this. 
+
+### Outcome
+We will be working on the front end likes tomorrow so I will look into buttons in React this evening for advice and inspiration. 
