@@ -33,3 +33,33 @@ As for my work on Monday, I paired up with Ben. We successfully hooked up our `F
 
 ### In conclusion
 I will make sure to have a look at this [article](https://www.robinwieruch.de/local-storage-react) before working further through log in functionality. I will also try and use it in my simple weather app I did over the weekend, making sure to deepen my understanding of `localStorage` Hook. 
+
+# Short log from 01/12/2020 to 03/12/20.
+
+These three days were probably the most intensive so far. We have been on track to complete all the basic functionality by Wednesday evening, until we hit a major blockade with regards to our `mongoose` schemas. These were to tangled and nested together and were causing difficulties to link up the database `via` controllers to the front-end of our project. 
+That realisation has crushed on us on Wednesday.
+
+Nevertheless, after talking it over in team, having our coach voicing his opinion on it we decided to really focus on simplifying and untangling our schemas. 
+It worked out. With simplified and ready to consume back-end API (which we achieved by midday on Thursday), we moved on and recreated the front-end. We managed to complete the basic functionalities of the app within this short time space. 
+Our app, albeit basic, can: 
+ - Sing up a user,
+ - Log in and out the user, making sure that only logged in users can access posts and interact with them.
+ - Post a public comment, 
+ - Like a public comment,
+ - Comment other users' posts. 
+
+This outburst of productivity in the team was really enjoyable. We managed to overcome so many blockers in a day. For example we learned how to retrieve data from `objects saved in `localStorage`. This can be don like so: 
+``` const handleSubmit = (evt) => {
+      console.log("handleSubmit is fired");
+      evt.preventDefault();
+      setComment(comment);
+      var retrievedObject = localStorage.getItem('user');
+
+       postComment(postOfReqId, JSON.parse(retrievedObject).name, comment);
+       refreshPage();
+  } 
+```
+
+Or we learned how to make sure to style `bootstrap` elements with `css` styles and native `react` options. 
+### In conclusion
+We have experienced a steep learning curve and went through many blockers. However, this puts us in a position where we made sure we can deliver an MVP model of the project on time. It also massively boosted our confidence for the upcoming final project we will most likely do in the same team 👍 .
