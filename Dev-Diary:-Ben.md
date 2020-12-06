@@ -47,6 +47,9 @@ We did make good decisions from the start, such as agreeing the use of branches 
 8. Small, short lived feature branches and lots of PR's worked well.
 9. Keep it simple and build up from there.  Make it work, then refactor.
 10. I think the routes page should have gone to 'page template' type components that held child components (would have solved our nav bar refresh issue).  See comment about props too.
+11. Be conscious of old data in the DB that could be causing problems with newer code.
+12. Set up a staging environment so testing is not all local (should help but not eliminate the above)
+
 
 
 
